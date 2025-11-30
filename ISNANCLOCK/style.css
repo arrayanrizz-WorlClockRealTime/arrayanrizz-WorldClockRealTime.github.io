@@ -1,0 +1,117 @@
+/* Reset dasar untuk konsistensi */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Body dengan gradient background gelap futuristik */
+body {
+    font-family: 'Courier New', monospace; /* Font monospace untuk nuansa futuristik */
+    background: linear-gradient(135deg, #0a0a0a, #1a1a2e, #16213e); /* Gradient gelap dengan nuansa biru */
+    color: #00d4ff; /* Biru neon untuk teks */
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 20px;
+}
+
+/* Header dengan judul dan subtitle */
+header {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+header h1 {
+    font-size: 3rem;
+    text-shadow: 0 0 20px #00d4ff; /* Glow efek pada judul */
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+/* Grid layout untuk kartu kota, responsive */
+.clock-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); /* Grid responsif, minimal 300px per kartu */
+    gap: 20px;
+    width: 100%;
+    max-width: 1200px;
+}
+
+/* Kartu untuk setiap kota */
+.city-card {
+    background: rgba(0, 0, 0, 0.8); /* Background semi-transparan */
+    border: 1px solid #00d4ff;
+    border-radius: 10px;
+    padding: 20px;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease; /* Animasi hover halus */
+    box-shadow: 0 0 10px rgba(0, 212, 255, 0.3); /* Glow ringan default */
+}
+
+.city-card:hover {
+    transform: scale(1.05); /* Scale pada hover */
+    box-shadow: 0 0 20px rgba(0, 212, 255, 0.8); /* Glow lebih kuat pada hover */
+}
+
+/* Nama kota dan bendera */
+.city-name {
+    font-size: 1.5rem;
+    margin-bottom: 10px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 10px;
+}
+
+.flag {
+    font-size: 2rem; /* Ukuran ikon bendera */
+}
+
+/* Zona waktu */
+.timezone {
+    font-size: 1rem;
+    margin-bottom: 15px;
+    opacity: 0.7;
+}
+
+/* Jam digital dengan glow */
+.time {
+    font-size: 3rem;
+    font-weight: bold;
+    margin-bottom: 10px;
+    text-shadow: 0 0 15px #00d4ff; /* Glow pada jam */
+    transition: text-shadow 0.5s ease; /* Animasi halus pada update */
+}
+
+/* Tanggal */
+.date {
+    font-size: 1.2rem;
+    opacity: 0.8;
+}
+
+/* Footer */
+footer {
+    margin-top: 40px;
+    text-align: center;
+    font-size: 0.9rem;
+    opacity: 0.6;
+}
+
+/* Responsivitas untuk mobile */
+@media (max-width: 768px) {
+    header h1 {
+        font-size: 2rem;
+    }
+    .city-card {
+        padding: 15px;
+    }
+    .time {
+        font-size: 2rem;
+    }
+}
